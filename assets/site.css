@@ -1387,3 +1387,25 @@ a.pf-card:hover { border-color:rgba(30,41,59,0.45); }
 .pf-note-t{margin-top:18px;font-size:.88rem;color:#64748B}
 .pf-tl{color:#8F7108;text-decoration:underline}
 .pf-hero .pf-badge{margin-top:14px}
+
+/* Hero portrait */
+.pf-hero-in { display: flex; align-items: center; justify-content: space-between; gap: 48px; }
+.pf-hero-txt { flex: 1; min-width: 0; }
+.pf-hero-photo { width: 216px; height: 216px; border-radius: 50%; object-fit: cover; border: 3px solid #C9A227; box-shadow: 0 12px 36px rgba(0,0,0,.38); flex-shrink: 0; }
+@media (max-width: 700px) {
+  .pf-hero-in { flex-direction: column; align-items: flex-start; gap: 28px; }
+  .pf-hero-photo { order: -1; width: 144px; height: 144px; }
+}
+
+/* CV download link in the nav */
+.pf-nav nav a.pf-cv { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gold); border-radius: 999px; padding: 4px 12px; color: var(--ink); }
+.pf-nav nav a.pf-cv:hover { background: var(--gold); color: #fff; }
+.pf-nav nav a.pf-cv svg { display: block; }
+
+/* Mobile nav: brand row, then links row, CV chip at the end */
+@media (max-width: 600px) {
+  .pf-nav-in { flex-wrap: wrap; height: auto; row-gap: 2px; padding: 8px 0; }
+  .pf-nav nav { display: flex; flex-wrap: wrap; align-items: center; width: 100%; }
+  .pf-nav nav a { margin-left: 0; margin-right: 18px; padding: 8px 0; }
+  .pf-nav nav a.pf-cv { margin-left: auto; margin-right: 0; padding: 4px 12px; }
+}
